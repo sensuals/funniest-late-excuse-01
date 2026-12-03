@@ -6,8 +6,9 @@
 
 One sentence of excuse for arriving late to a meeting,
 written to `/output/entry.txt` by `main.py`. The office
-plant unionized overnight, and the morning went to
-negotiating its demand for a window seat.
+ghost returns the speaker's badge at 8:57, makes him
+sign for the haunting, and leaves him as its emergency
+contact.
 
 ## Run it
 

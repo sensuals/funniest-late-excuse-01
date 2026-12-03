@@ -1,32 +1,33 @@
 """Write the late-to-a-meeting excuse to entry.txt.
 
 The contest wants one sentence, at most 199 characters:
-the funniest excuse for arriving late to a meeting. This
-provisional line gives the office plant a union and a
-single demand, a window seat. The speaker spent the
-morning as management's negotiator, which is why the
-meeting started without him. The plant is the concrete
-detail, the union is the absurd leap, and the window
-seat lands the twist at the end.
+the funniest excuse for arriving late to a meeting. The
+office ghost returns the speaker's badge at 8:57, on the
+way to this meeting, then makes him sign for the
+haunting. The signing is the delay: without the badge
+he cannot go on, and the paperwork eats the minutes
+that make him late. The badge and the clock time are
+the concrete details, the ghost is the absurd leap, and
+the emergency contact lands the twist at the end. The
+speaker loses: the haunting is now his responsibility,
+and the obligation stays attached after he walks in.
 
-The tournament winner replaces this line by direct
-revision of this file, with the two-run test repeated
-after the change.
-
-Revision note: "overnight" stays. A variant without it
-saved ten characters but lost the escalation, the sense
-that the plant organized while everyone slept and the
-speaker walked into a dispute already in progress. The
-cause is concrete, the picture lands on the first read,
-and the line can be said flat to a meeting room door.
+Revision note: the meeting anchor sits in the setup,
+before the signing, so the cause reads in one pull and
+the punch arrives last with nothing after it. A variant
+that put the meeting after the signing split the cause
+in two and lost the duel. A variant that made the ghost
+the speaker's own emergency contact also lost: the
+ghost turned helpful and the twist lost its victim.
+The line can be said flat to a meeting room door.
 """
 
 import os
 
 ENTRY = (
-    "Sorry I'm late, our office plant unionized overnight "
-    "and I spent the morning negotiating its demand for "
-    "a window seat."
+    "The office ghost returned my badge at 8:57 on my way "
+    "to this meeting and made me sign for the haunting, "
+    "so I am now its emergency contact."
 )
 OUTPUT_NAME = "entry.txt"
 MAX_CHARS = 199
