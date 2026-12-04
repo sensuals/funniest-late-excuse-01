@@ -46,14 +46,31 @@ tag-to-certificate bridge left the delay unclear.
 Two more judges then dueled three beekeeper variants
 against the first beekeeper wording, the ghost, and
 the strongest field rival, a water buffalo chairing
-the meeting. This wording beat the first beekeeper
-wording four to zero and the ghost four to zero;
-every beekeeper wording and the ghost lost to the
-buffalo, whose departure and meeting times make its
-delay the clearest in the field. This wording closes
-that gap as far as the swarm twist allows. That
-record, not a guess, is why this line replaces the
-ghost. The gate check below also rejects exclamation
+the meeting. That beekeeper wording beat the first
+beekeeper wording four to zero and the ghost four
+to zero, and it replaced the ghost for round 2.
+
+Final-round revision: round 2 judged the beekeeper
+line 97th of 2,755, so it did not lead and a
+replacement had to prove itself against it. Two
+fresh panels dueled improvement candidates against
+the beekeeper line and its board neighbours in both
+orders. This interpreter line beat the beekeeper
+line in both orders with every judge, swept the
+neighbours ranked 92 to 96, and split only against
+the strongest fresh rival, a pigeon chairing the
+meeting. A final panel then dueled it against a
+host-controls-the-microphone variant: this line won
+two judges to one because its delay chain is
+closed end to end (one nod at 8:47, held for the
+oath and headset check until 8:59) and its leap,
+translating a language the speaker does not speak,
+is the larger absurd jump. The twist also lands
+last and stays true while the line is spoken: the
+speaker is late and is now the meeting's unwilling
+interpreter. That record, not a guess, is why this
+line replaces the beekeeper line for the final.
+The gate check below also rejects exclamation
 and question marks, since a second sentence beat
 hiding behind either one would break the
 one-sentence rule the judge scores first.
@@ -62,10 +79,11 @@ one-sentence rule the judge scores first.
 import os
 
 ENTRY = (
-    "At 8:48 on my way to this 9:00 meeting, the "
-    "beekeeper made me hold the queen's cage until the "
-    "hive settled, so her swarm followed me in and is "
-    "circling this table."
+    "Sorry I'm late — at 8:47 the interpreter quit, I "
+    "nodded once, and I was held for the oath and "
+    "headset check until 8:59, so I'm contractually "
+    "translating this meeting into a language I don't "
+    "speak."
 )
 OUTPUT_NAME = "entry.txt"
 MAX_CHARS = 199
