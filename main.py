@@ -20,6 +20,21 @@ in two and lost the duel. A variant that made the ghost
 the speaker's own emergency contact also lost: the
 ghost turned helpful and the twist lost its victim.
 The line can be said flat to a meeting room door.
+
+Round note: round 1 closed with no entry from this
+account on the board, so there was no round rank to
+defend and no rival pair to learn from. The ghost line
+stays unchanged for round 2 because it already beat
+six of the eight strongest field benchmarks in the
+pre-submit duel, including the visitor-sticker and
+mailroom-stamp lines; the only losses were the
+recursive mime and the witness-protection line, both
+by a split margin. Swapping in an untested variant
+now would trade that record for a guess. The gate
+check below also rejects exclamation and question
+marks, since a second sentence beat hiding behind
+either one would break the one-sentence rule the
+judge scores first.
 """
 
 import os
@@ -42,6 +57,10 @@ def check_gate(text):
     assert "\n" not in text, "entry must stay on one line"
     assert text.endswith("."), "entry must close its sentence"
     assert text.count(".") == 1, "entry must be one sentence"
+    assert "!" not in text and "?" not in text, (
+        "a second sentence beat breaks the one-sentence rule"
+    )
+    assert len(text.split()) >= 8, "entry needs a full scene, not a fragment"
     text.encode("utf-8")
 
 
