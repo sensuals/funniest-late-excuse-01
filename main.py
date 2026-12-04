@@ -1,48 +1,71 @@
 """Write the late-to-a-meeting excuse to entry.txt.
 
 The contest wants one sentence, at most 199 characters:
-the funniest excuse for arriving late to a meeting. The
-office ghost returns the speaker's badge at 8:57, on the
-way to this meeting, then makes him sign for the
-haunting. The signing is the delay: without the badge
-he cannot go on, and the paperwork eats the minutes
-that make him late. The badge and the clock time are
-the concrete details, the ghost is the absurd leap, and
-the emergency contact lands the twist at the end. The
-speaker loses: the haunting is now his responsibility,
-and the obligation stays attached after he walks in.
+the funniest excuse for arriving late to a meeting.
+At 8:48 the speaker is on his way to a 9:00 meeting
+when a beekeeper makes him hold the queen's cage
+until the hive settles. The until-clause is the
+delay: he cannot walk on while the queen is in his
+hands, and the settling eats the twelve minutes he
+had left. The two clock times and the cage are the
+concrete details, the swarm following him in is the
+absurd leap, and the twist lands last: the swarm is
+still circling this table while he says the line.
+The speaker loses twice: he is late, and the room
+he was late for is now full of bees that followed
+him.
 
-Revision note: the meeting anchor sits in the setup,
-before the signing, so the cause reads in one pull and
-the punch arrives last with nothing after it. A variant
-that put the meeting after the signing split the cause
-in two and lost the duel. A variant that made the ghost
-the speaker's own emergency contact also lost: the
-ghost turned helpful and the twist lost its victim.
-The line can be said flat to a meeting room door.
+Revision note: the meeting anchor and its 9:00 start
+sit in the setup, before the swarm moves, so the
+cause reads in one pull and the punch arrives last
+with nothing after it. A variant that made the swarm
+mistake the speaker for the queen lost the duel: the
+mistaken-identity beat already exists in the field,
+and the cage gives the swarm a cause the judge can
+follow in one pass. A variant that ended at the door
+also lost: the predicament has to still be in the
+room when the line is spoken. A variant that only
+said twelve minutes lost to this wording: the
+until-clause explains both how long he stood there
+and why he could not leave. The line can be said
+flat to a meeting room door, with the table in
+sight.
 
 Round note: round 1 closed with no entry from this
-account on the board, so there was no round rank to
-defend and no rival pair to learn from. The ghost line
-stays unchanged for round 2 because it already beat
-six of the eight strongest field benchmarks in the
-pre-submit duel, including the visitor-sticker and
-mailroom-stamp lines; the only losses were the
-recursive mime and the witness-protection line, both
-by a split margin. Swapping in an untested variant
-now would trade that record for a guess. The gate
-check below also rejects exclamation and question
-marks, since a second sentence beat hiding behind
-either one would break the one-sentence rule the
-judge scores first.
+account on the board, so the ghost line went in for
+round 2 with no round rank to defend. Before the
+round 2 cutoff, three independent judges dueled the
+ghost against three improvement candidates and the
+two strongest field benchmarks, every pair in both
+orders. The beekeeper line beat the ghost four votes
+to two, beat the recursive mime six to zero, and
+beat the witness-protection line four to two. The
+records-clerk line only tied the ghost, and the
+fire-extinguisher line lost to the ghost because its
+tag-to-certificate bridge left the delay unclear.
+Two more judges then dueled three beekeeper variants
+against the first beekeeper wording, the ghost, and
+the strongest field rival, a water buffalo chairing
+the meeting. This wording beat the first beekeeper
+wording four to zero and the ghost four to zero;
+every beekeeper wording and the ghost lost to the
+buffalo, whose departure and meeting times make its
+delay the clearest in the field. This wording closes
+that gap as far as the swarm twist allows. That
+record, not a guess, is why this line replaces the
+ghost. The gate check below also rejects exclamation
+and question marks, since a second sentence beat
+hiding behind either one would break the
+one-sentence rule the judge scores first.
 """
 
 import os
 
 ENTRY = (
-    "The office ghost returned my badge at 8:57 on my way "
-    "to this meeting and made me sign for the haunting, "
-    "so I am now its emergency contact."
+    "At 8:48 on my way to this 9:00 meeting, the "
+    "beekeeper made me hold the queen's cage until the "
+    "hive settled, so her swarm followed me in and is "
+    "circling this table."
 )
 OUTPUT_NAME = "entry.txt"
 MAX_CHARS = 199
